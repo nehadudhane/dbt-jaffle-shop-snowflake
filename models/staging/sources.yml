@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: jaffle_shop
+    description: Raw jaffle shop data stored in Snowflake.
+    database: RAW
+    schema: JAFFLE_SHOP
+    tables:
+      - name: CUSTOMERS
+        description: Raw customer table.
+      - name: ORDERS
+        description: Raw orders table.
+
+  - name: stripe
+    description: Raw payment data stored in Snowflake.
+    database: RAW
+    schema: STRIPE
+    tables:
+      - name: PAYMENT
+        description: Raw payment table.
